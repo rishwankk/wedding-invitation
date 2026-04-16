@@ -1,0 +1,355 @@
+:root {
+  --text-dark: #3c2a21;
+  --text-red: #722620; /* Deep maroon/red for Bride Name */
+  --gold: #bfa15f;
+  --bg-cream: #efebe4;
+  --font-serif: 'Playfair Display', serif;
+  --font-script: 'Great Vibes', cursive;
+  --font-sans: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-serif);
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.invitation-container {
+  width: 100%;
+  max-width: 450px;
+  min-height: 100vh;
+  background-color: var(--bg-cream);
+  background-image: url('./assets/texture.png');
+  background-size: cover;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Floral Corners */
+.floral-top, .floral-bottom {
+  position: absolute;
+  width: 120px;
+  opacity: 0.9;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.floral-bottom-left {
+  bottom: -10px;
+  left: -20px;
+  width: 160px;
+  transform: rotate(0deg);
+}
+
+.floral-bottom-right {
+  bottom: -10px;
+  right: -20px;
+  width: 160px;
+  transform: scaleX(-1);
+}
+
+.floral-top-left {
+  top: -10px;
+  left: -20px;
+  transform: rotate(180deg);
+}
+
+.floral-top-right {
+  top: -10px;
+  right: -20px;
+  transform: rotate(180deg) scaleX(-1);
+}
+
+/* Gold Arch Frame */
+.arch-frame {
+  flex-grow: 1;
+  border: 2px solid var(--gold);
+  border-top-left-radius: 50vw;
+  border-top-right-radius: 50vw;
+  margin: 10px;
+  padding: 30px 15px 70px; 
+  position: relative;
+  z-index: 20;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Typography styles */
+.bismillah-text {
+  font-family: 'Amiri', serif;
+  font-size: 24px;
+  color: var(--text-red);
+  margin-bottom: 8px;
+}
+
+.text-small {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.parents-names {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-red);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.request-text {
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.name-script {
+  font-family: var(--font-script);
+  font-size: 40px;
+  color: var(--text-red);
+  font-weight: 400;
+  line-height: 1.1;
+  margin-top: 5px;
+}
+
+.with-text {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 5px 0;
+  font-style: italic;
+}
+
+.parents-info {
+  font-size: 11px;
+  font-weight: 600;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
+.insha-allah {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 2px;
+  margin-bottom: 15px;
+}
+
+.event-title {
+  font-family: var(--font-script);
+  font-size: 30px;
+  color: var(--text-red);
+  margin-bottom: 15px;
+}
+
+.date-text {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.time-text {
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.venue-text {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.venue-bold {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.best-wishes {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* Beautiful RSVP section */
+.rsvp-section {
+  margin-top: 25px;
+  width: 100%;
+}
+
+.rsvp-title {
+  font-family: var(--font-script);
+  font-size: 26px;
+  color: var(--text-red);
+  margin-bottom: 15px;
+}
+
+.person-counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.counter-btn {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.counter-btn:hover, .counter-btn:active {
+  background: var(--gold);
+  color: white;
+}
+
+.counter-number {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-dark);
+  min-width: 20px;
+}
+
+.rsvp-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 85%;
+  margin: 0 auto;
+}
+
+.btn-rsvp {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-yes {
+  background-color: var(--text-red);
+  color: white;
+  border: 2px solid var(--text-red);
+}
+
+.btn-yes:hover, .btn-yes:active {
+  background-color: var(--gold);
+  border-color: var(--gold);
+  box-shadow: 0 4px 10px rgba(191, 161, 95, 0.4);
+}
+
+.btn-no {
+  background-color: transparent;
+  color: var(--text-dark);
+  border: 2px solid #ccc;
+}
+
+.btn-no:hover, .btn-no:active {
+  border-color: var(--text-red);
+  color: var(--text-red);
+}
+
+/* Location Button */
+.btn-location {
+  display: inline-block;
+  background-color: transparent;
+  color: var(--text-red);
+  border: 1px solid var(--text-red);
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-weight: 600;
+  font-family: var(--font-sans);
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.btn-location:hover, .btn-location:active {
+  background-color: var(--text-red);
+  color: white;
+}
+
+/* Thank You View */
+.thank-you-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 30px;
+  padding: 0 10px;
+}
+
+.thank-you-title {
+  font-family: var(--font-script);
+  font-size: 36px;
+  color: var(--text-red);
+  margin-bottom: 20px;
+}
+
+.thank-you-msg {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+/* Responsiveness enhancements */
+@media (max-width: 380px) {
+  .name-script {
+    font-size: 34px;
+  }
+  .arch-frame {
+    padding-top: 20px;
+    padding-bottom: 50px;
+  }
+  .bismillah-text {
+    font-size: 20px;
+  }
+}
